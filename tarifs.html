@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarifs – Michèle POLI</title>
+    <meta name="description" content="Tarifs des soins énergétiques, chamaniques, guidances et formations.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8F9779;
+            --color-secondary: #D4C5B0;
+            --color-text: #4A4A4A;
+            --color-bg: #FAFAF9;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-[#D4C5B0] selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#FAFAF9]/90 backdrop-blur-md border-b border-[#E5E5E5] transition-all duration-300"
+        id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-widest text-gray-800 uppercase">
+                Michèle <span class="text-[#8F9779]">Poli</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <div
+                class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-[0.15em] font-bold text-gray-500">
+                <a href="index.html#accueil" class="text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact"
+                    class="px-6 py-2 bg-[#8F9779] text-white rounded-sm hover:bg-[#7A8266] transition">Contact</a>
+            </div>
+
+            <!-- Mobile Burger -->
+            <button id="mobile-menu-btn" class="lg:hidden text-2xl text-gray-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-full shadow-lg">
+            <div class="flex flex-col px-6 py-4 space-y-4 text-sm uppercase tracking-widest font-bold text-gray-600">
+                <a href="index.html#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact" class="text-[#8F9779]">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- Header Page -->
+    <header class="pt-32 pb-16 bg-[#F5F3EF] text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-6xl text-gray-800 mb-4 font-light">Tarifs</h1>
+            <p class="text-xl text-[#B08D55] font-serif italic">Investissez dans votre bien-être</p>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 md:px-12 max-w-6xl">
+
+            <!-- Intro -->
+            <div class="mb-12 text-center text-gray-600 font-light max-w-4xl mx-auto">
+                <p class="mb-4">
+                    En France, les techniques de soins holistiques, de plus en plus connues, ne sont pas encore
+                    reconnues. Renseignez-vous, votre mutuelle rembourse peut-être certaines pratiques assimilées aux
+                    médecines douces.
+                </p>
+                <div
+                    class="bg-gray-50 p-6 rounded-lg border border-gray-100 text-sm text-left space-y-2 inline-block mx-auto">
+                    <p><i class="fas fa-check text-[#8F9779] mr-2"></i> Je peux intervenir directement chez vous.
+                        Ajoutez un forfait déplacement de <strong>10€</strong>, dans un rayon de 10km aux alentours de
+                        Bayonne.</p>
+                    <p><i class="fas fa-check text-[#8F9779] mr-2"></i> Pour les prestations à distance, le règlement
+                        est à effectuer avant le service.</p>
+                    <p><i class="fas fa-check text-[#8F9779] mr-2"></i> Pour les forfaits soins, le règlement est à
+                        effectuer avant le premier soin.</p>
+                    <p><i class="fas fa-check text-[#8F9779] mr-2"></i> Pour les horaires, s'ils ne correspondent pas à
+                        vos disponibilités, n'hésitez pas à me contacter.</p>
+                    <p><i class="fas fa-check text-[#8F9779] mr-2"></i> Tarifs enfant : – de 12 ans.</p>
+                </div>
+            </div>
+
+            <div class="flex flex-col lg:flex-row gap-12 items-start">
+
+                <!-- Sidebar Navigation (Sticky) -->
+                <aside class="hidden lg:block lg:w-1/4 sticky top-32">
+                    <nav class="space-y-1">
+                        <a href="#soin-energetique"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Soin Énergétique
+                        </a>
+                        <a href="#tambour"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Tambour Chamanique
+                        </a>
+                        <a href="#desenvoutement"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Désenvoûtement
+                        </a>
+                        <a href="#coupe-feu"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Coupe Feu
+                        </a>
+                        <a href="#guidance"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Guidance
+                        </a>
+                        <a href="#coaching"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Coaching Holistique
+                        </a>
+                        <a href="#formations"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Formations
+                        </a>
+                        <a href="#initiations"
+                            class="block px-4 py-3 rounded hover:bg-gray-50 text-gray-600 hover:text-[#8F9779] transition border-l-4 border-transparent hover:border-[#8F9779]">
+                            Initiations Reiki
+                        </a>
+                    </nav>
+                </aside>
+
+                <!-- Main Content -->
+                <div class="lg:w-3/4 space-y-16">
+
+                    <!-- SECTION 1: SOIN ÉNERGÉTIQUE -->
+                    <div id="soin-energetique" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Soin Énergétique</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">* La durée d’un soin peut être variable (selon
+                            l’âge ou l’état de santé). Les forfaits peuvent commencer à partir de 2 séances.</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Soin (présentiel ou à
+                                            distance)</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif Enfant
+                                        </th>
+                                        <th class="p-4 font-semibold text-right">Tarif Adulte</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">1 Séance (30mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            32€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">40€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">1 Séance (1h00)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            57€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">65€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Forfait 5 Séances (30mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            135€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">175€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Forfait 5 Séances (1h00)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            260€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">300€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 2: SOIN AU TAMBOUR CHAMANIQUE -->
+                    <div id="tambour" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Soin au Tambour Chamanique</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">* La durée d’un soin peut être variable (selon
+                            l’âge ou l’état de santé). Enfants : -12 ans</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Soin (présentiel ou à
+                                            distance)</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif Enfant
+                                        </th>
+                                        <th class="p-4 font-semibold text-right">Tarif Adulte</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Libération (30mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            35€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">45€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Libération (1h00)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            50€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">60€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Harmonisation (30mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            35€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">45€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Effacement (25mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            35€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">45€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Mue (15mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            25€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">35€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Lumière (10mn)</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">
+                                            15€</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">25€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 3: DÉSENVOÛTEMENT -->
+                    <div id="desenvoutement" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Désenvoûtement</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">* 1H à 2H30 (en présentiel ou à distance). La durée
+                            peut être variable.</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Soin (présentiel ou à distance)</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif Enfant</th>
+                                        <th class="p-4 font-semibold text-right">Tarif Adulte</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Désenvoûtement (1H à 2H30)</td>
+                                        <td class="p-4 text-right font-serif text-[#8F9779] border-r border-gray-100">75€</td>
+                                        <td class="p-4 text-right font-serif text-[#8F9779] border-r border-gray-100">95€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Lieux (tarif variable)</td>
+                                        <td class="p-4 text-right font-serif text-[#8F9779]" colspan="2">Sur Devis</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 4: COUPE FEU -->
+                    <div id="coupe-feu" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Coupe Feu</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">* 1H à 2H30 (en présentiel ou à distance). La durée
+                            peut être variable.</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Soin (présentiel ou à distance)</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif Enfant</th>
+                                        <th class="p-4 font-semibold text-right">Tarif Adulte</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Coupe Feu (1H à 2H30)</td>
+                                        <td class="p-4 text-right font-serif text-[#8F9779] border-r border-gray-100">55€</td>
+                                        <td class="p-4 text-right font-serif text-[#8F9779] border-r border-gray-100">65€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 5: GUIDANCE -->
+                    <div id="guidance" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Guidance</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">Guidance à distance, par vidéo, visioconférence,
+                            téléphone</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Type de Guidance</th>
+                                        <th class="p-4 font-semibold border-r border-gray-200">Durée</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Guidance complète Oracles + Tarot (par vidéo)</td>
+                                        <td class="p-4 border-r border-gray-100">1h00</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">65€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Tirage 1 question</td>
+                                        <td class="p-4 border-r border-gray-100">15min</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">25€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Guidance complète (par visio ou tél)</td>
+                                        <td class="p-4 border-r border-gray-100">1h30</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">95€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Guidance + soin</td>
+                                        <td class="p-4 border-r border-gray-100">3h00</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">150€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 6: COACHING HOLISTIQUE -->
+                    <div id="coaching" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Coaching Holistique</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">Par téléphone ou visioconférence</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Accompagnement</th>
+                                        <th class="p-4 font-semibold border-r border-gray-200">Durée</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Individuel</td>
+                                        <td class="p-4 border-r border-gray-100">1h00</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">60€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Couple</td>
+                                        <td class="p-4 border-r border-gray-100">1h00</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">80€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Forfait Individuel</td>
+                                        <td class="p-4 border-r border-gray-100">5h</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">275€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">Forfait Couple</td>
+                                        <td class="p-4 border-r border-gray-100">5h</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">375€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 7: FORMATIONS -->
+                    <div id="formations" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Formations</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">À distance en visioconférence. -25€ sur une
+                            formation + une initiation Reiki.</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Formation</th>
+                                        <th class="p-4 font-semibold border-r border-gray-200">Durée</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">À la guérison (en individuel)</td>
+                                        <td class="p-4 border-r border-gray-100">1 journée</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">170€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">À la guérison (en groupe 4 pers max)</td>
+                                        <td class="p-4 border-r border-gray-100">1 journée</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">125€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">À la guidance (en individuel)</td>
+                                        <td class="p-4 border-r border-gray-100">1 journée</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">170€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">À la guidance (en groupe 4 pers max)</td>
+                                        <td class="p-4 border-r border-gray-100">1 journée</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">125€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">À la protection (en individuel)</td>
+                                        <td class="p-4 border-r border-gray-100">1 journée</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">170€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">À la protection (en groupe 4 pers max)</td>
+                                        <td class="p-4 border-r border-gray-100">1 journée</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">125€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    <!-- SECTION 8: INITIATIONS -->
+                    <div id="initiations" class="scroll-mt-32">
+                        <h3 class="text-2xl font-serif text-gray-800 mb-6 border-b border-[#8F9779] pb-2 inline-block">
+                            Initiations Reiki Usui</h3>
+                        <p class="text-sm text-gray-500 mb-4 italic">1,5j par niveau, en présentiel ou à distance par
+                            Visio. Tarif variable si déplacement. -25€ sur une formation + une initiation Reiki.</p>
+                        <div class="overflow-x-auto bg-white rounded-lg shadow-sm border border-gray-100">
+                            <table class="w-full text-left border-collapse">
+                                <thead>
+                                    <tr class="bg-[#F5F3EF] text-gray-600 text-sm uppercase tracking-wider">
+                                        <th class="p-4 font-semibold border-r border-gray-200">Niveau</th>
+                                        <th class="p-4 font-semibold text-right border-r border-gray-200">Tarif</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="text-gray-600 divide-y divide-gray-100">
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">1er Niveau</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">170€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">2ème Niveau</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">250€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">3ème Niveau – Maître</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">350€</td>
+                                    </tr>
+                                    <tr class="hover:bg-gray-50 transition even:bg-[#F5F3EF]/50">
+                                        <td class="p-4 border-r border-gray-100">4ème Niveau – Maître Enseignant</td>
+                                        <td class="p-4 text-right font-serif text-[#B08D55] border-r border-gray-100">900€</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#FAFAF9] pt-20 pb-10 border-t border-[#E5E5E5]">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-xs text-gray-400 uppercase tracking-widest mb-4">&copy; 2024 Michèle Poli - Tous droits
+                réservés.</p>
+            <div class="space-x-4 flex justify-center items-center">
+                <a href="https://www.facebook.com/Reikilibretoi64?locale=fr_FR" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/michelepoliguerisseuse/" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@michelepoliguerisseuse" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@MichelePoliChamaneart" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

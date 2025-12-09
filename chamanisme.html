@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Chamanisme – Michèle POLI</title>
+    <meta name="description"
+        content="Qu'est-ce que le chamanisme ? Découvrez cette pratique ancestrale, ses outils et le rôle du chamane.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8F9779;
+            --color-secondary: #D4C5B0;
+            --color-text: #4A4A4A;
+            --color-bg: #FAFAF9;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-[#D4C5B0] selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#FAFAF9]/90 backdrop-blur-md border-b border-[#E5E5E5] transition-all duration-300"
+        id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-widest text-gray-800 uppercase">
+                Michèle <span class="text-[#8F9779]">Poli</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <div
+                class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-[0.15em] font-bold text-gray-500">
+                <a href="index.html#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact"
+                    class="px-6 py-2 bg-[#8F9779] text-white rounded-sm hover:bg-[#7A8266] transition">Contact</a>
+            </div>
+
+            <!-- Mobile Burger -->
+            <button id="mobile-menu-btn" class="lg:hidden text-2xl text-gray-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-full shadow-lg">
+            <div class="flex flex-col px-6 py-4 space-y-4 text-sm uppercase tracking-widest font-bold text-gray-600">
+                <a href="index.html#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact" class="text-[#8F9779]">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- Header Page -->
+    <header class="pt-32 pb-16 bg-[#F5F3EF] text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-6xl text-gray-800 mb-4 font-light">Le Chamanisme</h1>
+            <p class="text-xl text-[#B08D55] font-serif italic">Une voie de guérison et de sagesse</p>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 md:px-12 max-w-4xl">
+            <div class="text-lg font-light leading-relaxed text-gray-600 space-y-8 text-justify">
+
+                <div>
+                    <h2 class="text-3xl font-serif text-gray-800 mb-4">Qu’est-ce que le chamanisme ?</h2>
+                    <p>
+                        Le chamanisme s’est adapté aux différents continents, aux différentes cultures et religions à
+                        travers le temps. Cette méthode permet une communication et une interaction avec les esprits (de
+                        la nature, des défunts, d’autres mondes) grâce à un état modifié de conscience et ainsi obtenir
+                        une accumulation de pouvoir intérieur, un bénéfice personnel ou social, un changement dans la
+                        vie pour soi ou autrui. Ce qui est caché peut, grâce aux capacités du chamane et à certaines
+                        techniques, certains rituels, être révélé.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-3xl font-serif text-gray-800 mb-4">Le Chamane</h2>
+                    <p>
+                        Le chamane est une personne qui pratique le chamanisme. Le mot chamane vient de la langue
+                        Toungouze (en Sibérie). Le chamane est un guérisseur de l’âme, un sorcier, un médium et un
+                        magicien. Tous les guérisseurs, les sorciers, les médiums ou les magiciens ne sont pas forcément
+                        des chamanes.
+                    </p>
+                    <p class="mt-4">
+                        Une personne attirée par ce mode de vie peut devenir un chamaniste mais ne sera pas un chamane
+                        car une personne devient chamane parce qu’elle est élue par les esprits qui n’auront de cesse de
+                        la tester lors de son parcours initiatique. Le chamane n’a pas le choix, refuser de suivre cette
+                        voie amène à la folie, à la maladie ou la mort. Vivre ce parcours initiatique isole car un
+                        chamane est un être de pouvoir et cela fait peur.
+                    </p>
+                    <p class="mt-4">
+                        Les chamanes font partie de la société. On les trouve autant dans nos villes qu’à la campagne
+                        car les esprits sont partout. Ses outils (extérieurs et intérieurs) lui permettent de rentrer en
+                        état modifié de conscience, de contacter les esprits ou servent de support pour la divination.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-3xl font-serif text-gray-800 mb-4">Les Outils et Pratiques</h2>
+                    <ul class="list-disc pl-6 space-y-2 marker:text-[#B08D55]">
+                        <li><strong>Le tambour chamanique :</strong> frappé à un certain rythme et à une certaine
+                            fréquence, il permet d’entrer dans un cycle d’ondes Tétas. Les voyages chamaniques sont sans
+                            danger.</li>
+                        <li><strong>Le hochet :</strong> permet de prévenir les esprits qu’un voyage va commencer et
+                            qu’ils vont être sollicités, permet de nettoyer un lieu, une personne, renforce l’aura,
+                            défait les nœuds et permet à l’énergie de circuler.</li>
+                        <li><strong>Le plumeau :</strong> sert au nettoyage énergétique, aux fumigations et à repousser
+                            les esprits ou les énergies qui ont provoqué certaines maladies.</li>
+                        <li><strong>Les plantes de purification :</strong> sont diverses selon les cultures et utilisées
+                            selon ses préférences personnelles.</li>
+                    </ul>
+                    <p class="mt-4">
+                        Le véritable outil du chamane est sa faculté à voyager entre les mondes et à collaborer avec les
+                        esprits qui deviennent ses alliés. Les alliés du chamane sont avant tout son animal de pouvoir,
+                        sa plante de pouvoir et sa pierre de pouvoir et sont sollicités lors des voyages.
+                    </p>
+                </div>
+
+                <div>
+                    <h2 class="text-3xl font-serif text-gray-800 mb-4">Les Trois Mondes</h2>
+                    <p>
+                        Les voyages se font dans les trois mondes :
+                    </p>
+                    <ul class="list-disc pl-6 space-y-2 mt-2 marker:text-[#B08D55]">
+                        <li><strong>Le monde d’en bas :</strong> relié aux énergies de la Terre, où se trouvent les
+                            animaux de pouvoir et les esprits des chamanes défunts.</li>
+                        <li><strong>Le monde d’en haut :</strong> relié aux énergies éthérées, où se trouvent les êtres
+                            spirituels.</li>
+                        <li><strong>Le monde du milieu :</strong> qui se divise avec une partie visible, celle que nous
+                            connaissons et voyons et une partie invisible où demeurent les esprits de la nature, des
+                            ancêtres, des êtres humains et des éléments.</li>
+                    </ul>
+                </div>
+
+                <div class="bg-[#F5F3EF] p-8 border-l-4 border-[#8F9779]">
+                    <h3 class="text-2xl font-serif text-gray-800 mb-2">Le Rôle du Chamane</h3>
+                    <p>
+                        Le véritable chamane est un rêveur conscient et actif. En prenant le contrôle du rêve, porte
+                        d’autres dimensions, il devient le créateur de la réalité. Il est un médiateur entre les mondes
+                        en interagissant avec les esprits pour être instruit, obtenir des informations, afin de modifier
+                        la réalité grâce à sa maîtrise de l’extase.
+                    </p>
+                    <p class="mt-4">
+                        Il n’est pas l’instrument des esprits et obtient leur collaboration car il possède une maîtrise
+                        sur les esprits (son propre esprit ou les esprits maléfiques). Il est un guerrier de l’esprit
+                        lorsqu’il les affronte car il est un exorciste, il ne se laisse pas manipuler par eux, il
+                        s’adapte en permanence, combat les schémas erronés des conditionnements.
+                    </p>
+                    <p class="mt-4">
+                        Il est aussi un guérisseur de l’âme et ne sera vraiment intéressé que par sa guérison. Il est un
+                        passeur d’âme, il permet de passer des caps pour une évolution, pour les vivants et les défunts.
+                        Il voyage dans les mondes des morts pour les guider, il est un psychopompe. Il est un conteur,
+                        un transmetteur. Il agit sur le monde et le transforme. Les âmes se nourrissent d’histoire, le
+                        chamane aide les âmes à se construire. Il crée des récits contenant du pouvoir afin de façonner
+                        la réalité.
+                    </p>
+                    <p class="mt-4 font-bold text-[#8F9779]">
+                        Le chamane possède toutes ces caractéristiques, peut en avoir développé certaines plus que
+                        d’autres mais sera confronté, à un moment ou à un autre à chacun de ces points. Une personne qui
+                        n’aurait pas toutes ces caractéristiques n’est pas un chamane. Le chamane a un rôle pour et dans
+                        la communauté.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#FAFAF9] pt-20 pb-10 border-t border-[#E5E5E5]">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-xs text-gray-400 uppercase tracking-widest mb-4">&copy; 2024 Michèle Poli - Tous droits
+                réservés.</p>
+            <div class="space-x-4 flex justify-center items-center">
+                <a href="https://www.facebook.com/Reikilibretoi64?locale=fr_FR" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/michelepoliguerisseuse/" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@michelepoliguerisseuse" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@MichelePoliChamaneart" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

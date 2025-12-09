@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mentions Légales – Michèle POLI</title>
+    <meta name="description" content="Mentions légales du site de Michèle Poli.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8F9779;
+            --color-secondary: #D4C5B0;
+            --color-text: #4A4A4A;
+            --color-bg: #FAFAF9;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-[#D4C5B0] selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#FAFAF9]/90 backdrop-blur-md border-b border-[#E5E5E5] transition-all duration-300"
+        id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-widest text-gray-800 uppercase">
+                Michèle <span class="text-[#8F9779]">Poli</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <div
+                class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-[0.15em] font-bold text-gray-500">
+                <a href="index.html#accueil" class="text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact"
+                    class="px-6 py-2 bg-[#8F9779] text-white rounded-sm hover:bg-[#7A8266] transition">Contact</a>
+            </div>
+
+            <!-- Mobile Burger -->
+            <button id="mobile-menu-btn" class="lg:hidden text-2xl text-gray-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-full shadow-lg">
+            <div class="flex flex-col px-6 py-4 space-y-4 text-sm uppercase tracking-widest font-bold text-gray-600">
+                <a href="index.html#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact" class="text-[#8F9779]">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- Header Page -->
+    <header class="pt-32 pb-16 bg-[#F5F3EF] text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-6xl text-gray-800 mb-4 font-light">Mentions Légales</h1>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <section class="py-20 bg-white">
+        <div
+            class="container mx-auto px-6 md:px-12 max-w-4xl text-sm text-gray-600 leading-relaxed text-justify space-y-8">
+
+            <p>
+                Conformément aux dispositions des articles 6-III et 19 de la Loi n° 2004-575 du 21 juin 2004 pour la
+                Confiance dans l’économie numérique, dite L.C.E.N., nous portons à la connaissance des utilisateurs et
+                visiteurs du site michelepoli.com les informations suivantes :
+            </p>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">ÉDITEUR</h3>
+                <p>
+                    Le site michelepoli.com est la propriété exclusive de Auto-entrepreneur POLI Michèle, qui
+                    l’édite.<br>
+                    <strong>POLI Michèle Auto-entrepreneur</strong><br>
+                    Tél : 06 34 25 54 34<br>
+                    24 RUE SERGENT MARCEL DUHAU 64100 BAYONNE<br>
+                    Immatriculée au Registre du Commerce et des Sociétés de 841204316 sous le numéro 84120431600019<br>
+                    Numéro TVA intracommunautaire : FR44841204316<br>
+                    Adresse de courrier électronique : contact@michelepoli.com<br>
+                    Directeur de la publication : Michèle POLI<br>
+                    Contactez le responsable de la publication : contact@michelepoli.com
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">HÉBERGEMENT</h3>
+                <p>
+                    Le site est hébergé par o2switch.<br>
+                    <strong>o2switch SARL</strong><br>
+                    Chemin des Pardiaux<br>
+                    63000 Clermont-Ferrand, France<br>
+                    Tél : 04 44 44 60 40<br>
+                    Site web : <a href="https://www.o2switch.fr" target="_blank"
+                        class="text-[#8F9779] hover:underline">www.o2switch.fr</a>
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">CONCEPTION DU SITE</h3>
+                <p>
+                    Ce site a été conçu et réalisé par :<br>
+                    <strong>CMS64</strong><br>
+                    Agence Web<br>
+                    Site web : <a href="https://cms64.fr" target="_blank"
+                        class="text-[#8F9779] hover:underline">www.cms64.fr</a>
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">DESCRIPTION DES SERVICES FOURNIS</h3>
+                <p>
+                    Le site michelepoli.com a pour objet de fournir une information concernant l’ensemble des activités
+                    de la société. Le propriétaire du site s’efforce de fournir sur le site michelepoli.com des
+                    informations aussi précises que possible. Toutefois, il ne pourra être tenue responsable des
+                    omissions, des inexactitudes et des carences dans la mise à jour, qu’elles soient de son fait ou du
+                    fait des tiers partenaires qui lui fournissent ces informations. Toutes les informations proposées
+                    sur le site michelepoli.com sont données à titre indicatif, sont non exhaustives, et sont
+                    susceptibles d’évoluer. Elles sont données sous réserve de modifications ayant été apportées depuis
+                    leur mise en ligne.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">PROPRIÉTÉ INTELLECTUELLE ET CONTREFAÇONS</h3>
+                <p>
+                    Le proprietaire du site est propriétaire des droits de propriété intellectuelle ou détient les
+                    droits d’usage sur tous les éléments accessibles sur le site, notamment les textes, images,
+                    graphismes, logo, icônes, sons, logiciels… Toute reproduction, représentation, modification,
+                    publication, adaptation totale ou partielle des éléments du site, quel que soit le moyen ou le
+                    procédé utilisé, est interdite, sauf autorisation écrite préalable à l’email :
+                    contact@michelepoli.com . Toute exploitation non autorisée du site ou de l’un quelconque de ces
+                    éléments qu’il contient sera considérée comme constitutive d’une contrefaçon et poursuivie
+                    conformément aux dispositions des articles L.335-2 et suivants du Code de Propriété Intellectuelle.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">LIENS HYPERTEXTES</h3>
+                <p>
+                    Le site michelepoli.com contient un certain nombre de liens hypertextes vers d’autres sites
+                    (partenaires, informations …) mis en place avec l’autorisation du propriétaire du site . Cependant,
+                    le propriétaire du site n’a pas la possibilité de vérifier le contenu des sites ainsi visités et
+                    décline donc toute responsabilité de ce fait quand aux risques éventuels de contenus illicites.
+                </p>
+            </div>
+
+            <div>
+                <h3 class="text-lg font-bold text-gray-800 mb-2">PROTECTION DES BIENS ET DES PERSONNES – GESTION DES
+                    DONNÉES PERSONNELLES</h3>
+                <p>
+                    Utilisateur : Internaute se connectant, utilisant le site susnommé : michelepoli.com<br>
+                    En France, les données personnelles sont notamment protégées par la loi n° 78-87 du 6 janvier 1978,
+                    la loi n° 2004-801 du 6 août 2004, l’article L. 226-13 du Code pénal et la Directive Européenne du
+                    24 octobre 1995.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#FAFAF9] pt-20 pb-10 border-t border-[#E5E5E5]">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-xs text-gray-400 uppercase tracking-widest mb-4">&copy; 2024 Michèle Poli - Tous droits
+                réservés.</p>
+            <div class="space-x-4 flex justify-center items-center">
+                <a href="https://www.facebook.com/Reikilibretoi64?locale=fr_FR" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/michelepoliguerisseuse/" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@michelepoliguerisseuse" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@MichelePoliChamaneart" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>

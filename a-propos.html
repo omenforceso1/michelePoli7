@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À Propos – Michèle POLI</title>
+    <meta name="description"
+        content="Découvrez le parcours de Michèle Poli, Chamane, Maître Reiki et guérisseuse de l'âme.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Lato:wght@300;400;700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #8F9779;
+            --color-secondary: #D4C5B0;
+            --color-text: #4A4A4A;
+            --color-bg: #FAFAF9;
+        }
+
+        body {
+            font-family: 'Lato', sans-serif;
+            background-color: var(--color-bg);
+            color: var(--color-text);
+        }
+
+        h1,
+        h2,
+        h3,
+        h4,
+        .font-serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .font-hand {
+            font-family: 'Great Vibes', cursive;
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-[#D4C5B0] selection:text-white">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#FAFAF9]/90 backdrop-blur-md border-b border-[#E5E5E5] transition-all duration-300"
+        id="navbar">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-serif tracking-widest text-gray-800 uppercase">
+                Michèle <span class="text-[#8F9779]">Poli</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <div
+                class="hidden lg:flex items-center space-x-8 text-xs uppercase tracking-[0.15em] font-bold text-gray-500">
+                <a href="index.html#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact"
+                    class="px-6 py-2 bg-[#8F9779] text-white rounded-sm hover:bg-[#7A8266] transition">Contact</a>
+            </div>
+
+            <!-- Mobile Burger -->
+            <button id="mobile-menu-btn" class="lg:hidden text-2xl text-gray-600">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div id="mobile-menu"
+            class="hidden lg:hidden bg-white border-t border-gray-100 absolute w-full left-0 top-full shadow-lg">
+            <div class="flex flex-col px-6 py-4 space-y-4 text-sm uppercase tracking-widest font-bold text-gray-600">
+                <a href="index.html#accueil" class="hover:text-[#8F9779] transition">Accueil</a>
+                <a href="index.html#soins" class="hover:text-[#8F9779] transition">Soins</a>
+                <a href="index.html#guidance" class="hover:text-[#8F9779] transition">Guidance et Accompagnement</a>
+                <a href="index.html#formations" class="hover:text-[#8F9779] transition">Formation et Initiation</a>
+                <a href="index.html#tarifs" class="hover:text-[#8F9779] transition">Tarifs</a>
+                <a href="index.html#contact" class="text-[#8F9779]">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+
+    <!-- Header Page -->
+    <header class="pt-32 pb-16 bg-[#F5F3EF] text-center">
+        <div class="container mx-auto px-6">
+            <h1 class="text-5xl md:text-6xl text-gray-800 mb-4 font-light">À Propos</h1>
+            <p class="text-xl text-[#B08D55] font-serif italic">Michèle POLI</p>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6 md:px-12 max-w-5xl">
+            <div class="flex flex-col md:flex-row gap-12 items-start">
+
+                <!-- Image (Placeholder ou réutilisation) -->
+                <div class="md:w-1/3 sticky top-24">
+                    <div class="aspect-[3/4] bg-gray-100 relative z-10 overflow-hidden shadow-xl">
+                        <img src="pp.jpg" alt="Michèle Poli" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+                <!-- Texte -->
+                <div class="md:w-2/3 text-lg font-light leading-relaxed text-gray-600 space-y-6 text-justify">
+                    <h2 class="text-3xl font-serif text-gray-800 mb-2">Chamane, Médium, Maître Reiki...</h2>
+
+                    <p>
+                        Le parcours d'éveil que je vis en conscience depuis 2013 m'a poussée à me reconnecter à mon
+                        essence pure. Ce parcours m'a dirigée entre autres vers le Reiki, les cartes, les Lahochis puis
+                        la réflexologie, le massage Californien et le métamorphisme pour enfin découvrir le Chamanisme,
+                        la peinture et l'écriture. Il m'a aussi reconnectée à ma lignée galactique, celle des êtres
+                        métamorphes, et à leur médecine.
+                    </p>
+                    <p>
+                        J’ai suivi des initiations et des formations dans la matière, mais j’en ai aussi reçu grâce aux
+                        mondes subtils. Forte de toutes ces initiations/formations et compétences, je peux aujourd’hui
+                        associer des techniques de soins qui demandent un savoir-faire à des compétences énergétiques et
+                        médiumniques qui font appel à un savoir être.
+                    </p>
+                    <p>
+                        J’utilise mes diverses capacités et compétences pour apporter mon aide afin de partager mes
+                        connaissances et mes compréhensions, afin de transmettre cet amour inconditionnel en la vie,
+                        afin de soulager, d’apaiser, de purifier, de libérer les maux mais surtout, afin d’éveiller les
+                        consciences pour permettre de se reconnecter à son essence pure, de reprendre le pouvoir de sa
+                        vie et d’apprendre l’amour inconditionnel de soi. Tout ceci dans le but d’aider à trouver un
+                        bien-être intérieur.
+                    </p>
+                    <p>
+                        Je réalise ceci au travers des divers soins et initiations que je propose, au travers de divers
+                        réseaux sociaux que j’anime, de ma guidance, de mes écrits et de ma peinture.
+                    </p>
+
+                    <blockquote class="border-l-4 border-[#B08D55] pl-6 py-2 my-8 italic text-xl text-gray-500">
+                        "Se définir limite, alors que nous sommes des êtres illimités."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#FAFAF9] pt-20 pb-10 border-t border-[#E5E5E5]">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-xs text-gray-400 uppercase tracking-widest mb-4">&copy; 2024 Michèle Poli - Tous droits
+                réservés.</p>
+            <div class="space-x-4 flex justify-center items-center">
+                <a href="https://www.facebook.com/Reikilibretoi64?locale=fr_FR" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/michelepoliguerisseuse/" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.tiktok.com/@michelepoliguerisseuse" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-tiktok"></i></a>
+                <a href="https://www.youtube.com/@MichelePoliChamaneart" target="_blank"
+                    class="text-gray-400 hover:text-[#8F9779] transition"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
